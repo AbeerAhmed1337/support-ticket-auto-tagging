@@ -1,0 +1,7 @@
+anthropic
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+numpy
